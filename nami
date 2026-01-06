@@ -27,3 +27,20 @@ $domDocument->appendChild($domComment2);
 echo $domDocument->saveXML();
 
 ?>
+
+\\\\\\\\\\\\\\
+<?php
+
+// Create a new DOMDocument
+$domDocument = new DOMDocument('1.0', 'iso-8859-1');
+
+// Use createComment() function to add a new comment node
+$domComment = $domDocument->createComment('GeeksforGeeks');
+
+// Append element to the document
+$domDocument->appendChild($domComment);
+
+// Save the XML file and display it
+echo $domDocument->saveXML();
+
+?>
